@@ -15,3 +15,8 @@ Anderen kunnen de wijzigingen bekijken en goedkeuren voordat ze worden samengevo
 2. Maak een nieuwe branch
 3. Doe een wijziging
 4. Open een Pull Request
+5. Wacht op goedkeuring en merge de wijzigingen
+
+## Bijdragen
+
+Iedereen is welkom om bij te dragen aan dit project via een Pull Request!
